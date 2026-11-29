@@ -18,7 +18,7 @@ I build distributed cloud backend systems, high-throughput data platforms, and d
 - **Microsoft** — Stateful resource provider backend for Azure Service Fabric Managed Clusters (cluster lifecycle, VMSS provisioning, AZ migrations, automated canary rollout health across 700K+ nodes).
 - **Apple (Apple Maps)** — High-throughput data pipelines processing 1M+ daily photos and 5TB+/day GPS telemetry across 50+ vendors; cut ETL latency by 90% and rolled out platform-wide mTLS authentication.
 - **Intel (Habana Labs)** — Optimized deep learning kernels on Gaudi AI accelerators (up to 80x speedup) and built cross-framework ML operators for PyTorch, TensorFlow, and ONNX.
-- **Published Research** — Geometric algorithms for generalized matrix inversion.
+- **Published Research** — Co-authored [*Geometric Algorithm for Generalized Inverse of Rank Deficient Real Matrices*](https://link.springer.com/chapter/10.1007/978-981-97-2066-8_12) (*Springer LNNS Vol. 964, ICMC 2024, pp. 123–136*) at Intel — introduced **GenPinv**, an LU/QR four-fundamental-subspaces projection algorithm for computing Moore–Penrose pseudoinverses of large rank-deficient matrices without SVD, with a formal basis-invariance/uniqueness proof and double-precision max absolute error down to `6.07e-12` vs. MATLAB `pinv()` on `5512×5512` matrices.
 
 ### Links
 - **LinkedIn:** [linkedin.com/in/hk-2608](https://www.linkedin.com/in/hk-2608/)
