@@ -2,7 +2,7 @@
 
 Software Engineer at **Microsoft** (Azure Service Fabric Managed Clusters) · Previously **Apple** (Apple Maps Data Engineering) & **Intel** (Habana Labs) · IIIT Nagpur
 
-I build distributed cloud backend systems, high-throughput data platforms, and deterministic risk/execution infrastructure in **Go, Python, Java, C++, and C#**.
+I build distributed cloud backend systems, high-throughput data platforms, and deterministic risk/execution infrastructure in **C#, Java, Scala, Python, and C++**.
 
 ---
 
