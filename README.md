@@ -16,11 +16,13 @@ I build distributed cloud backend systems, high-throughput data platforms, and d
 | **[Trading Research](https://github.com/hkedia08/trading-research)** | 330+ honest negative backtest studies (NSE & U.S. equities, statutory costs, Deflated Sharpe Ratio) and 4 SHA-256-frozen forward paper ledgers. | [Repository](https://github.com/hkedia08/trading-research) |
 
 ### Background
-- **Microsoft** — Stateful resource provider backend for Azure Service Fabric Managed Clusters (cluster lifecycle, VMSS provisioning, AZ migrations, automated canary rollout health across 700K+ nodes).
+- **Microsoft** — Stateful resource provider backend for Azure Service Fabric Managed Clusters (zero-downtime AZ migrations across 6,000+ clusters / 250K+ nodes, VMSS provisioning, and automated canary rollout health across 700K+ nodes).
 - **Apple (Apple Maps)** — High-throughput data pipelines processing 1M+ daily photos and 5TB+/day GPS telemetry across 50+ vendors; cut ETL latency by 90% and rolled out platform-wide mTLS authentication.
 - **Intel (Habana Labs)** — Optimized deep learning kernels on Gaudi AI accelerators (up to 80x speedup) and built cross-framework ML operators for PyTorch, TensorFlow, and ONNX.
 - **Published Research** — Co-authored [*Geometric Algorithm for Generalized Inverse of Rank Deficient Real Matrices*](https://link.springer.com/chapter/10.1007/978-981-97-2066-8_12) (*Springer LNNS Vol. 964, ICMC 2024, pp. 123–136*) at Intel — introduced **GenPinv**, an LU/QR four-fundamental-subspaces projection algorithm for computing Moore–Penrose pseudoinverses of large rank-deficient matrices without SVD, with a formal basis-invariance/uniqueness proof and double-precision max absolute error down to `6.07e-12` vs. MATLAB `pinv()` on `5512×5512` matrices.
 
 ### Links
+- **Email:** [harshkedia600@gmail.com](mailto:harshkedia600@gmail.com)
 - **LinkedIn:** [linkedin.com/in/hk-2608](https://www.linkedin.com/in/hk-2608/)
 - **X (Twitter):** [@__harsh2608](https://x.com/__harsh2608)
+- **PyPI:** [tradegate-firewall](https://pypi.org/project/tradegate-firewall/) · [ghostless](https://pypi.org/project/ghostless/)
